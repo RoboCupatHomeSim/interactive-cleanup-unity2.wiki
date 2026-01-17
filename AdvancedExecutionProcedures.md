@@ -4,11 +4,11 @@ The application starts in the competition mode if the the executionMode of Inter
 
 In the mode for the competition, the pre-generated EnvironmentInfoXX.json file is used to relocate objects and AvatarMotionXX.dat is used to reproduce the movements of the human avatar.  In this case, if these files are not found, an error will occur.
 
-In the data generation mode, need to prepare the VR headset(Oculus Quest 2).
+In the data generation mode, need to prepare the VR headset(Meta Quest 2).
 The position and orientation of relocatable objects is determined randomly upon execution, and the graspable objects are determined by the objects pointed by the human avatar. Then EnvironmentInfoXX.json and AvatarMotionXX.dat will be output.
 
 
-# Generate the Competition data using Oculus Quest 2
+# Generate the Competition data using Meta Quest 2
 
 Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.  
 You can use Meta Quest 2 or 3 to generate the competition data.  
@@ -18,7 +18,7 @@ Note that EnvironmentInfo**01**.json and AvatarMotion**01**.dat will be updated 
 1. Start the ROS side application.
 1. Set the executionMode of InteractiveCleanupConfig.json to 1 and start the application.
 1. Proceed as usual until receiving "I_am_ready" message.
-1. Perform the pointing action using Oculus Touch Controller as follows:  
+1. Perform the pointing action using Meta Quest Touch Controller as follows:  
     1. Press the A button or the X button. (Start recording)  
     1. Control the thumbstick to move the avatar as needed. And press the middle finger trigger to display a laser pointer.  The laser is just a guide for pointing.  
     1. Select the grasping target with the laser pointer and press the index finger trigger.   
