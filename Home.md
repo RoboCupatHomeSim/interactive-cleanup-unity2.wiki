@@ -1,4 +1,4 @@
-Welcome to the interactive-cleanup-unity wiki! :bowtie:
+Welcome to the interactive-cleanup-unity2 wiki! :bowtie:
 
 ![System](https://github.com/RoboCupatHomeSim/interactive-cleanup-unity2/wiki/images/interactive-cleanup-system.jpg)
 
