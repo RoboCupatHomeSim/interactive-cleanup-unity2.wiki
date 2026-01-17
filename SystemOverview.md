@@ -4,7 +4,7 @@ The system overview of the Interactive Cleanup is described below.
 
 The system configuration for this competitive challenge is outlined below.
 
-![System](https://github.com/RoboCupatHomeSim/interactive-cleanup-unity/wiki/images/interactive-cleanup-system.jpg)
+![System](https://github.com/RoboCupatHomeSim/interactive-cleanup-unity2/wiki/images/interactive-cleanup-system.jpg)
 
 The Windows computer runs the Interactive Cleanup program. The Interactive Cleanup program has been created in Unity.  
 The Ubuntu computer runs the rosbridge server, the SIGVerse rosbridge server, and the robot controller created by the competition participants.

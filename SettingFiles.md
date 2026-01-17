@@ -8,7 +8,7 @@ A list of the settings file is as follows:
 1. SIGVerseConfig / InteractiveCleanup / PlaybackXX.dat
 
 For configuration files of SIGVerse please refer to following website.  
-https://github.com/RoboCupatHomeSim/common-unity/wiki/SettingFiles
+https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
 
 
 ## InteractiveCleanupConfig.json
@@ -91,7 +91,7 @@ The InteractiveCleanupScore.txt file is fundamentally output to record the score
 EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Interactive Cleanup program.  
 The names of objects to grasp as well as the position and orientation of the graspable objects, the position and orientation of objects for cleanup and other information are saved in the JSON format.  
 **XX** in the file name is the attempt number of the task. EnvironmentInfo01.json would be the name of the file for the first attempt of a task.  
-This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Various Execution Methods](VariousExecutionMethods))
+This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Advanced Execution Procedures](AdvancedExecutionProcedures))
 
 The items in the file are as follows.
 
@@ -109,7 +109,7 @@ The items in the file are as follows.
 
 AvatarMotionXX.dat is a file recording the time-series motion data of the human avatar output by the Interactive Cleanup program.  
 **XX** in the file name is the attempt number of the task. AvatarMotion01.dat would be the name of the file for the first attempt of a task.  
-This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Various Execution Methods](VariousExecutionMethods))
+This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Advanced Execution Procedures](AdvancedExecutionProcedures))
 
 
 ## PlaybackXX.dat

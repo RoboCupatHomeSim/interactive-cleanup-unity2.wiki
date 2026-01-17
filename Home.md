@@ -1,6 +1,6 @@
 Welcome to the interactive-cleanup-unity wiki! :bowtie:
 
-![System](https://github.com/RoboCupatHomeSim/interactive-cleanup-unity/wiki/images/interactive-cleanup-system.jpg)
+![System](https://github.com/RoboCupatHomeSim/interactive-cleanup-unity2/wiki/images/interactive-cleanup-system.jpg)
 
 [![Sample Movie](https://img.youtube.com/vi/Av2x5cfpuJ8/0.jpg)](https://www.youtube.com/watch?v=Av2x5cfpuJ8)
 
@@ -10,6 +10,6 @@ Welcome to the interactive-cleanup-unity wiki! :bowtie:
 
 ### Details of the Unity project
 - [Screen](Screen)
-- [ROS Message](https://github.com/RoboCupatHomeSim/interactive-cleanup-ros/wiki/RosMessage) (Jump to another wiki page)
+- [ROS Message](https://github.com/RoboCupatHomeSim/ros2-competition-msgs/wiki/RosMessage-InteractiveCleanup) (Jump to another wiki page)
 - [Setting Files](SettingFiles)
 - [Advanced Execution Procedures](AdvancedExecutionProcedures)
