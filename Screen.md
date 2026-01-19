@@ -1,4 +1,4 @@
-Fundamentally, the camera shall track the robot in the screen as shown below.
+Basically, the camera should track the robot on the screen as shown below.
 
 ![System](https://github.com/RoboCupatHomeSim/interactive-cleanup-unity2/wiki/images/interactive-cleanup-screen.png)
 
