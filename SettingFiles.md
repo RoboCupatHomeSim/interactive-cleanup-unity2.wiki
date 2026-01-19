@@ -2,9 +2,9 @@
 
 A list of the settings file is as follows:
 1. SIGVerseConfig / InteractiveCleanup / InteractiveCleanupConfig.json
-1. SIGVerseConfig / InteractiveCleanup / InteractiveCleanupScore.txt
 1. SIGVerseConfig / InteractiveCleanup / EnvironmentInfoXX.json
 1. SIGVerseConfig / InteractiveCleanup / AvatarMotionXX.dat
+1. SIGVerseConfig / InteractiveCleanup / InteractiveCleanupScore.txt
 1. SIGVerseConfig / InteractiveCleanup / PlaybackXX.dat
 
 For SIGVerse configuration files, please refer to the following page.  
@@ -69,23 +69,6 @@ InteractiveCleanupConfig.json is a dedicated Interactive Cleanup settings file.
 </table>
 
 
-## InteractiveCleanupScore.txt
-
-InteractiveCleanupScore.txt is a file recording the score output by the Interactive Cleanup program.  
-This file records the score for the first task on the first line and the score for the second task on the second line.
-
-An example of the InteractiveCleanupScore.txt is as follows.
-
-```
-70
-100
-60
-20
-```
-
-The InteractiveCleanupScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileUsed is true in InteractiveCleanupConfig.json.
-
-
 ## EnvironmentInfoXX.json
 
 EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Interactive Cleanup program.  
@@ -110,6 +93,23 @@ The items in the file are as follows.
 AvatarMotionXX.dat is a file recording the time-series motion data of the human avatar output by the Interactive Cleanup program.  
 **XX** in the file name is the attempt number of the task. AvatarMotion01.dat would be the name of the file for the first attempt of a task.  
 This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Advanced Execution Procedures](AdvancedExecutionProcedures))
+
+
+## InteractiveCleanupScore.txt
+
+InteractiveCleanupScore.txt is a file recording the score output by the Interactive Cleanup program.  
+This file records the score for the first task on the first line and the score for the second task on the second line.
+
+An example of the InteractiveCleanupScore.txt is as follows.
+
+```
+70
+100
+60
+20
+```
+
+The InteractiveCleanupScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileUsed is true in InteractiveCleanupConfig.json.
 
 
 ## PlaybackXX.dat
