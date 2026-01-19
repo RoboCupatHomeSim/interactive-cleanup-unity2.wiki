@@ -28,6 +28,6 @@ Note that EnvironmentInfo**01**.json and AvatarMotion**01**.dat will be updated 
 - The default number of the graspable objects is 13.
 - If you want to change the positions of the graspable objects, change the positions of Layout2019IC01/GraspingCandidatesPositions/GraspingCandidatesPositionXX.  
 (The graspable objects will be placed randomly at the positions of GraspingCandidatesPositionXX.)
-- There are white objects at the initial position of the human avatar as a landmark.
+- There are white spheres at the initial position of the human avatar as a landmark.
 
 The competition data is output in the above procedure, and it is also possible to verify in real time how the robot moves according to the movements of the human who is pointing.
