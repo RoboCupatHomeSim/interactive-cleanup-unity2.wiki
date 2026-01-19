@@ -7,7 +7,7 @@ A list of the settings file is as follows:
 1. SIGVerseConfig / InteractiveCleanup / AvatarMotionXX.dat
 1. SIGVerseConfig / InteractiveCleanup / PlaybackXX.dat
 
-For configuration files of SIGVerse please refer to following website.  
+For SIGVerse configuration files, please refer to the following page.  
 https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
 
 
