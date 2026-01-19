@@ -8,10 +8,9 @@ In the data generation mode, need to prepare the VR headset(Meta Quest 2).
 The position and orientation of relocatable objects is determined randomly upon execution, and the graspable objects are determined by the objects pointed by the human avatar. Then EnvironmentInfoXX.json and AvatarMotionXX.dat will be output.
 
 
-# Generate the Competition data using Meta Quest 2
+# How to Create Tasks
 
-Competition data means EnvironmentInfoXX.json and AvatarMotionXX.dat.  
-You can use Meta Quest 2 or 3 to generate the competition data.  
+You can generate EnvironmentInfoXX.json and AvatarMotionXX.dat using Meta Quest 2/3.  
 Please install [Meta Horizon Link](https://www.meta.com/help/quest/509273027107091/).  
 Note that EnvironmentInfo**01**.json and AvatarMotion**01**.dat will be updated when you perform the following data generation procedure.
 
