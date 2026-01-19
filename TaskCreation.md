@@ -1,11 +1,11 @@
 # Execution Mode
 
-The application starts in the competition mode if the the executionMode of InteractiveCleanupConfig.json is **0**, it starts in the data generation mode if it is **1**.
+The application starts in the competition mode if the executionMode of InteractiveCleanupConfig.json is **0**, it starts in the data generation mode if it is **1**.
 
 In the mode for the competition, the pre-generated EnvironmentInfoXX.json file is used to relocate objects and AvatarMotionXX.dat is used to reproduce the movements of the human avatar.  In this case, if these files are not found, an error will occur.
 
-In the data generation mode, need to prepare the VR headset(Meta Quest 2).
-The position and orientation of relocatable objects is determined randomly upon execution, and the graspable objects are determined by the objects pointed by the human avatar. Then EnvironmentInfoXX.json and AvatarMotionXX.dat will be output.
+In the data generation mode, you need to prepare a VR headset(Meta Quest 2).
+The position and orientation of relocatable objects are determined randomly upon execution, and the graspable objects are determined by the objects pointed at by the human avatar. Then EnvironmentInfoXX.json and AvatarMotionXX.dat will be output.
 
 
 # How to Create Tasks
