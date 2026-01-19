@@ -1,9 +1,9 @@
 # Resume the Competition from the middle
 
-If a session is terminated before completion for any reason, have to restart the application and resume the competition from the next session.
+If a session is terminated before completion for any reason, the application must be restarted and the competition resumed from the next session.
 
-In that case, first add the score of the session that ended illegally to InteractiveCleanupScore.txt.  
-Then set isScoreFileUsed to true in InteractiveCleanupConfig.json and run the application. The application will then read the scores from the InteractiveCleanupScore.txt and resume the competition from the next session that ended illegally.
+In that case, first add the score of the session that ended abnormally to InteractiveCleanupScore.txt.  
+Then set isScoreFileUsed to true in InteractiveCleanupConfig.json and run the application. The application will then read the scores from the InteractiveCleanupScore.txt and resume the competition from the next session that ended abnormally.
 
 
 # Playback of Robot Movements during the session
