@@ -72,7 +72,6 @@ InteractiveCleanupConfig.json is a dedicated Interactive Cleanup settings file.
 EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Interactive Cleanup app.  
 The names of objects to grasp as well as the position and orientation of the graspable objects, the position and orientation of objects for cleanup and other information are saved in the JSON format.  
 **XX** in the file name is the attempt number of the task. EnvironmentInfo01.json would be the name of the file for the first attempt of a task.  
-This file is generated if the execution mode (executionMode) is the data generation mode. (Described in [Advanced Execution Procedures](AdvancedExecutionProcedures))
 
 The items in the file are as follows.
 
