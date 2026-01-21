@@ -1,4 +1,7 @@
-Welcome to the interactive-cleanup-unity2 wiki! :bowtie:
+Welcome to the interactive-cleanup-unity2 wiki! 
+
+In this task, the robot grasps an object located at a place pointed to by a human avatar, and then delivers it to another place the avatar points to.  
+This task focuses on recognizing human actions.
 
 ![System](https://github.com/RoboCupatHomeSim/interactive-cleanup-unity2/wiki/images/interactive-cleanup-system.jpg)
 
