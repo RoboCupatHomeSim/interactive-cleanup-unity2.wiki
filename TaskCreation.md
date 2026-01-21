@@ -11,7 +11,7 @@ The position and orientation of relocatable objects are determined randomly upon
 # How to Create Tasks
 
 You can generate EnvironmentInfoXX.json and AvatarMotionXX.dat using Meta Quest 2/3.  
-Please install [Meta Horizon Link](https://www.meta.com/help/quest/509273027107091/).  
+On the Windows PC, connect your Meta Quest 2/3 to the PC via [Meta Horizon Link](https://www.meta.com/help/quest/509273027107091/), and leave it in standby mode.  
 Note that EnvironmentInfo**01**.json and AvatarMotion**01**.dat will be updated when you perform the following data generation procedure.
 
 1. Start the ROS side application.
